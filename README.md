@@ -1,16 +1,47 @@
-## Hi there 👋
+<h1 align="center">
+  👋 ¡Hola! Soy Jason Guadamuz
+</h1>
 
-<!--
-**JsonGMZ23/JsonGMZ23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+  Desarrollador de Software | Entusiasta de los Videojuegos | Apasionado del PC Hardware
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 Sobre Mí
+
+Soy un desarrollador Front-End con experiencia en la creación de aplicaciones web eficientes y escalables.
+
+Actualmente, estoy enfocado en el ecosistema de Salesforce.
+
+* 🌱 Estoy aprendiendo: **Salesforce**
+* 📫 Cómo contactarme: **guadamuz.lenin@gmail.com**
+
+---
+
+### 🛠️ Tecnologías y Herramientas
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce">
+</p>
+
+---
+
+### 🎮 Intereses y Hobbies
+
+<p align="center">
+  Cuando no estoy programando, me encontrarás:
+</p>
+
+* 🖥️ Armando y optimizando mi PC.
+* 🎮 Jugando videojuegos.
+
+---
+
+### 📊 Mis Estadísticas de GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JsonGMZ23&show_icons=true&theme=dark&count_private=true" alt="Estadísticas de GitHub de Jason Guadamuz">
+  <br>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JsonGMZ23&layout=compact&theme=dark" alt="Lenguajes Más Usados">
+</p>
